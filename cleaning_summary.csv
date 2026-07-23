@@ -1,0 +1,8 @@
+Issue,Finding,Action Taken
+Missing values,24 missing values found in Income,Replaced missing values using median Income
+Duplicate records,No duplicate rows found,Duplicate records checked and removed if present
+Column naming,Column names had inconsistent naming style,Standardized column names using lowercase and underscores
+Date format,Dt_Customer stored as text,Converted Dt_Customer to datetime format
+Text fields,Education and Marital_Status reviewed,Removed unnecessary leading/trailing spaces
+Negative values,No negative values found in checked numerical fields,Validated numerical values
+Potential outliers,Potential Year_Birth values reviewed,Reviewed potential data-quality issues

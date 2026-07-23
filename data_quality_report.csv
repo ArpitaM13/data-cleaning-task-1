@@ -1,0 +1,13 @@
+Check,Result
+Original Rows,2240
+Original Columns,29
+Final Rows,2240
+Final Columns,29
+Missing Income Values Before Cleaning,24
+Total Missing Values After Cleaning,0
+Duplicate Rows,0
+Negative Income Values,0
+Negative Recency Values,0
+Negative Purchase Values,0
+Date Conversion Errors,0
+Potential Year_Birth Values Before 1900,2
